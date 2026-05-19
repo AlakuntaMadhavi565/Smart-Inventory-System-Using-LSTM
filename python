@@ -1,0 +1,3 @@
+from prophet import Prophet
+m = Prophet()
+print("Prophet is working!")
